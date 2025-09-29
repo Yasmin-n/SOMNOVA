@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(255, 255, 255);
+    font-family: "UnifrakturCook", cursive;
+}
+
+h1 {
+    color: #480d75;
+    font-family: "Bangers", system-ui;
+    font-weight: 52px;
+    font-size: medium;
+}
+
+h2 {
+    font-family: "DM Sans", sans-serif;
+
+
+}
+
+ol {
+    color: #FF8EA7;
+}
+
+ul li {
+    color: #FF8EA7;
+    padding-left: 295px;
+    font-size: 1.5em;
+}
+
+strong {
+    color: #480d75;
+}
+
+p {
+    color: #480d75;
+}
+
+nav {
+    width: 100%;
+    height: 55px;
+    top: -55px;
+    background-color: #480d75;
+    position: relative;
+    float: left;
+    z-index: 3;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: #FF8EA7;
+    font-size: 1.0em;
+    padding-left: 0px;
+    line-height: 0px;
+    text-transform: none;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: aliceblue;
+}
+
+header {
+    width: 100%;
+    height: 165px;
+    float: left;
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+    background-color: #9B6EBE;
+    width: 100%;
+    max-width: 660px;
+    
+}
+
+#logo {
+    width: 121px;
+    height: 139px;
+    position: relative;
+    float: left;
+    margin: 5px 0 5px 40px;
+}
+
+
+footer {
+    width: 100%;
+    height: 105px;
+    background-color: #9B6EBE;
+}
+
+#icones {
+    padding-bottom: 200px;
+    padding-top: 75px;
+    padding-left: 200px;
+    position: relative;
+    float: left;
+}
+
+/* #fundotopo {
+    position: relative;
+    float: left;
+    margin: -220px 0 0 -70px;
+    z-index: 1;
+} */
+
+#pesquisa {
+    width: 865px;
+    position: relative;
+    float: left;
+    margin:27px 0 0 227px;
+    z-index: 2;
+}
+
+#divBusca {
+    background-color: #ffffff;
+    border: solid 1px;
+    width: 100%;
+    max-width: 865px;
+
+}
+
+#txtbusca {
+    float: left;
+    background-color: transparent;
+    padding-left: 5px;
+    font-style: italic;
+    font-size: 18px;
+    border: none;
+    height: 30px; 
+    width: 100%;
+    max-width: 865px;
+}
+
+#btnBusca{
+border: none;
+float: left;
+height: 32px;
+border-radius: 0 7px 7px 0;
+width: 70px;
+font-weight: bold;
+}
+
+#divBusca img{
+float: left;
+
+}
+/*sobreposição bootstrap*/
+.bg-light {
+    background-color: #4b0a73 !important;
+}
